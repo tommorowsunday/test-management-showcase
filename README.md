@@ -6,6 +6,30 @@ Repo ini hanya etalase. Kode sumbernya disimpan di repo private.
 
 **Coba aplikasinya:** https://btm-bitgroup-staging.vercel.app (lingkungan staging, daftar dengan email lalu masukkan kode OTP)
 
+## Tampilan
+
+Data pada gambar sudah disamarkan.
+
+**Dashboard**: ringkasan status dan progres eksekusi per project
+
+![Dashboard](screenshots/1-dashboard.jpg)
+
+**Test Cycle**: daftar test, status, jumlah langkah, bug, dan tombol eksekusi
+
+![Test Cycle](screenshots/2-test-cycle.jpg)
+
+**Roles & permissions**: hak Create/Update/Delete per fitur untuk setiap peran
+
+![Roles & permissions](screenshots/3-roles-permissions.jpg)
+
+**Automation**: export TC ID, impor hasil automation, dan konvensi nama test
+
+![Automation](screenshots/4-automation.jpg)
+
+**Halaman masuk**: password, kode OTP email, atau Google
+
+![Halaman masuk](screenshots/0-login.jpg)
+
 ## Fitur
 
 **Planning**
